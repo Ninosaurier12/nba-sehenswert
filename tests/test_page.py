@@ -16,6 +16,8 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = ROOT / "screenshots"
 DATASETS = {"echt": ROOT / "tests/fixtures/site_data", "demo": ROOT / "tests/demo/data"}
+if (ROOT / "data/index.json").exists():
+    DATASETS["aktuell"] = ROOT / "data"  # die Daten, die gleich veröffentlicht werden
 FORBIDDEN_WORDS = re.compile(
     r"verlängerung|overtime|\bOT\b|sieg|gewinn|verlor|endstand|punkte|bilanz|final", re.I
 )
@@ -40,7 +42,7 @@ def site(request, tmp_path_factory):
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2)
         page.goto(f"http://127.0.0.1:{server.server_port}/")
-        page.wait_for_selector("#inhalt .top, #inhalt .leer")
+        page.wait_for_selector("#inhalt > *")
         yield request.param, page
         browser.close()
     server.shutdown()
@@ -52,7 +54,9 @@ def overview_text(page):
 
 def test_uebersicht_ohne_spoiler(site):
     name, page = site
-    page.click("details.auslassen summary")  # auch eingeklappte Spiele prüfen
+    folded = page.query_selector("details.auslassen summary")
+    if folded:
+        folded.click()  # auch eingeklappte Spiele prüfen
     text = overview_text(page)
     assert not FORBIDDEN_WORDS.search(text), FORBIDDEN_WORDS.search(text)
     assert not SCORE_LIKE.search(text), SCORE_LIKE.search(text)
@@ -61,11 +65,14 @@ def test_uebersicht_ohne_spoiler(site):
         assert int(n) <= 100
     SHOTS.mkdir(exist_ok=True)
     page.screenshot(path=SHOTS / f"{name}-uebersicht.png", full_page=True)
-    page.click("details.auslassen summary")
+    if folded:
+        folded.click()
 
 
 def test_detail_erst_nach_tap_mit_hinweis(site):
     name, page = site
+    if not page.query_selector("#inhalt .top"):
+        pytest.skip("keine bewerteten Spiele in diesen Daten")
     assert not page.is_visible("#detail")
     page.click("#inhalt .top")
     page.wait_for_timeout(400)
@@ -85,6 +92,8 @@ def test_detail_erst_nach_tap_mit_hinweis(site):
 
 def test_einstellungen_wirken_sofort(site):
     name, page = site
+    if not page.query_selector("#inhalt .top"):
+        pytest.skip("keine bewerteten Spiele in diesen Daten")
     before = page.inner_text("#inhalt .top .zahl")
     page.click("#oeffne-einstellungen")
     page.wait_for_timeout(400)  # Einblendung abwarten

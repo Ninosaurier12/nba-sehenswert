@@ -1,0 +1,95 @@
+name: Täglich
+
+on:
+  schedule:
+    # GitHub rechnet in UTC. Je zwei Zeiten für Sommer- und Winterzeit,
+    # der Job "zeit" lässt nur die passende Hälfte weiterlaufen.
+    - cron: "0 6 * * *"    # 08:00 Berlin im Sommer
+    - cron: "30 7 * * *"   # 09:30 Berlin im Sommer
+    - cron: "0 7 * * *"    # 08:00 Berlin im Winter
+    - cron: "30 8 * * *"   # 09:30 Berlin im Winter
+  workflow_dispatch:
+    inputs:
+      datum:
+        description: "US-Spieldatum YYYY-MM-DD (leer = letzte Nacht)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: taeglich
+  cancel-in-progress: false
+
+jobs:
+  zeit:
+    runs-on: ubuntu-latest
+    outputs:
+      laufen: ${{ steps.pruefen.outputs.laufen }}
+    steps:
+      - id: pruefen
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          offset=$(TZ=Europe/Berlin date +%z)
+          case "$CRON" in
+            "0 6 * * *"|"30 7 * * *") soll=+0200 ;;
+            "0 7 * * *"|"30 8 * * *") soll=+0100 ;;
+            *) soll=$offset ;;  # manueller Start läuft immer
+          esac
+          echo "Berlin $offset, Cron '$CRON' braucht $soll"
+          if [ "$offset" = "$soll" ]; then echo "laufen=true" >> "$GITHUB_OUTPUT"; else echo "laufen=false" >> "$GITHUB_OUTPUT"; fi
+
+  bauen:
+    needs: zeit
+    if: needs.zeit.outputs.laufen == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r requirements-dev.txt && python -m playwright install --with-deps chromium
+
+      - name: Daten holen
+        env:
+          DATUM: ${{ inputs.datum }}
+        run: python build_data.py ${DATUM:+--date "$DATUM"}
+
+      - name: Tests (Metriken und Spoiler)
+        run: |
+          pytest -q
+          node --test tests/scoring.test.mjs
+
+      - name: Daten speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Daten $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - name: Seite zusammenstellen
+        run: |
+          mkdir _site
+          cp -r index.html style.css app.js scoring.js assets data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  veroeffentlichen:
+    needs: bauen
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
