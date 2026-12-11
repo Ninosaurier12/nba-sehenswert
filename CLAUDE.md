@@ -104,8 +104,11 @@ Regeln dazu:
 - Architektur bewusst einfach: Python-Skript holt Daten und berechnet
   Rohmetriken; statische Seite (HTML/CSS/Vanilla-JS). Kein Framework, keine
   Datenbank, kein Login.
-- Alle Zugriffe auf cdn.nba.com nur in nba_source.py (Timeouts, Retries,
-  realistischer User-Agent, Fehler loggen statt abstürzen).
+- Datenquelle ist die inoffizielle ESPN-Schnittstelle (site.api.espn.com),
+  nicht cdn.nba.com: dessen JSON-Endpunkte antworten seit 2026-12 überall mit
+  403 (entschieden mit Nino am 2026-12-11). Alle Zugriffe nur in
+  espn_source.py (Timeouts, Retries, realistischer User-Agent, Fehler loggen
+  statt abstürzen). Siehe docs/datenquelle.md.
 - Beispielantworten der Quelle liegen in tests/fixtures; pytest prüft die
   Metriken daran (mindestens: knappes Spiel, Blowout, Verlängerung, großes
   Comeback).
