@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#131b2e">
+<title>NBA sehenswert</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="kopf">
+  <button class="pfeil" id="aelter" aria-label="Vorherige Nacht">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <div class="titel">
+    <h1 id="nacht">NBA sehenswert</h1>
+    <p id="datum"></p>
+  </div>
+  <button class="pfeil" id="neuer" aria-label="Nächste Nacht">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <button class="zahnrad" id="oeffne-einstellungen" aria-label="Einstellungen">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+  </button>
+</header>
+
+<main id="inhalt" aria-live="polite"></main>
+
+<dialog id="detail" aria-labelledby="detail-titel">
+  <form method="dialog" class="blatt">
+    <h2 id="detail-titel"></h2>
+    <p class="warnung">Kann leichte Spoiler enthalten.</p>
+    <button type="button" id="zeige-teilwerte" class="knopf">Teilwerte anzeigen</button>
+    <ul id="teilwerte" hidden></ul>
+    <button class="knopf leise" value="schliessen">Schließen</button>
+  </form>
+</dialog>
+
+<dialog id="einstellungen" aria-labelledby="einstellungen-titel">
+  <form method="dialog" class="blatt">
+    <h2 id="einstellungen-titel">Gewichtung</h2>
+    <p class="hinweis">Wie stark jede Kategorie in die Bewertung eingeht. Änderungen wirken sofort.</p>
+    <div id="regler"></div>
+    <button type="button" id="standard" class="knopf leise">Standard wiederherstellen</button>
+    <button class="knopf" value="schliessen">Fertig</button>
+  </form>
+</dialog>
+</body>
+</html>
