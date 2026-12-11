@@ -58,7 +58,7 @@
    "away": {
     "abbr": "IND",
     "name": "Indiana Pacers",
-    "color": "#0c2340"
+    "color": "#ffd520"
    },
    "home": {
     "abbr": "WSH",
@@ -84,12 +84,12 @@
    "away": {
     "abbr": "NO",
     "name": "New Orleans Pelicans",
-    "color": "#0a2240"
+    "color": "#b4975a"
    },
    "home": {
     "abbr": "BKN",
     "name": "Brooklyn Nets",
-    "color": "#000000"
+    "color": "#ffffff"
    },
    "status": "final",
    "metrics": {
@@ -141,7 +141,7 @@
    "home": {
     "abbr": "MIL",
     "name": "Milwaukee Bucks",
-    "color": "#00471b"
+    "color": "#eee1c6"
    },
    "status": "final",
    "metrics": {
@@ -167,7 +167,7 @@
    "home": {
     "abbr": "PHX",
     "name": "Phoenix Suns",
-    "color": "#29127a"
+    "color": "#e56020"
    },
    "status": "final",
    "metrics": {
@@ -188,7 +188,7 @@
    "away": {
     "abbr": "DEN",
     "name": "Denver Nuggets",
-    "color": "#0e2240"
+    "color": "#fec524"
    },
    "home": {
     "abbr": "GS",
@@ -214,7 +214,7 @@
    "away": {
     "abbr": "UTAH",
     "name": "Utah Jazz",
-    "color": "#4e008e"
+    "color": "#79a3dc"
    },
    "home": {
     "abbr": "LAL",
@@ -271,7 +271,7 @@
    "home": {
     "abbr": "LAC",
     "name": "LA Clippers",
-    "color": "#12173f"
+    "color": "#c8102e"
    },
    "status": "final",
    "metrics": {
