@@ -32,12 +32,12 @@
    "away": {
     "abbr": "DEN",
     "name": "Denver Nuggets",
-    "color": "#0e2240"
+    "color": "#fec524"
    },
    "home": {
     "abbr": "PHX",
     "name": "Phoenix Suns",
-    "color": "#1d1160"
+    "color": "#e56020"
    },
    "status": "final",
    "metrics": {
@@ -110,7 +110,7 @@
    "away": {
     "abbr": "MIL",
     "name": "Milwaukee Bucks",
-    "color": "#00471b"
+    "color": "#eee1c6"
    },
    "home": {
     "abbr": "CLE",
@@ -162,7 +162,7 @@
    "away": {
     "abbr": "MIN",
     "name": "Minnesota Timberwolves",
-    "color": "#0c2340"
+    "color": "#78be20"
    },
    "home": {
     "abbr": "POR",
@@ -193,7 +193,7 @@
    "home": {
     "abbr": "IND",
     "name": "Indiana Pacers",
-    "color": "#002d62"
+    "color": "#ffd520"
    },
    "status": "pending"
   }

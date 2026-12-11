@@ -89,7 +89,7 @@ h2.abschnitt {
 .top .koerper { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: end; }
 .top .team { display: flex; align-items: center; gap: 0.75rem; font-size: 1.15rem; font-weight: 600; line-height: 1.2; }
 .top .team + .team { margin-top: 0.6rem; }
-.top .team img { width: 2.75rem; height: 2.75rem; }
+.top .kuerzel { width: 3.4rem; height: 2.4rem; font-size: 1.35rem; border-radius: 8px; }
 .top .bei { color: var(--leise); font-weight: 400; margin-right: 0.15em; }
 .top .wertung { text-align: right; }
 .top .zahl { display: block; font: 800 5.5rem/0.85 var(--anzeige); font-variant-numeric: tabular-nums; }
@@ -112,7 +112,13 @@ h2.abschnitt {
   background: linear-gradient(var(--gast) 0 50%, var(--heim) 50% 100%);
 }
 .zeile .team { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; line-height: 1.35; }
-.zeile .team img { width: 1.4rem; height: 1.4rem; }
+.zeile .kuerzel { width: 2.6rem; height: 1.45rem; font-size: 0.95rem; border-radius: 5px; }
+.kuerzel {
+  flex: none;
+  display: inline-grid; place-items: center;
+  font-family: var(--anzeige); font-weight: 800; letter-spacing: 0.04em;
+  line-height: 1;
+}
 .zeile .bei { color: var(--leise); font-weight: 400; }
 .zeile .wertung { grid-row: 1 / 3; grid-column: 2; text-align: right; align-self: center; }
 .zeile .zahl { display: block; font: 800 1.9rem/1 var(--anzeige); font-variant-numeric: tabular-nums; }
@@ -142,7 +148,7 @@ details.auslassen summary {
 details.auslassen summary::-webkit-details-marker { display: none; }
 details.auslassen summary::after { content: " +"; }
 details.auslassen[open] summary::after { content: " −"; }
-.offen .zeile { opacity: 0.7; }
+.offen .zeile { opacity: 0.7; grid-template-columns: 1fr; }
 
 /* Dialoge */
 dialog {

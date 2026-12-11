@@ -6,6 +6,10 @@ Sterne, nie Ergebnis, Sieger oder Bilanzen.
 
 Adresse nach dem Einrichten: https://ninosaurier12.github.io/nba-sehenswert/
 
+Teams erscheinen als Kürzel auf ihrer Teamfarbe. Logos gibt es bewusst nicht,
+weil Repository und Seite öffentlich sind und Logos urheberrechtlich geschützt
+sein können.
+
 ## So funktioniert es
 
 1. GitHub Actions startet jeden Morgen um 08:00 und 09:30 deutscher Zeit
@@ -106,7 +110,7 @@ hat das keinen Einfluss.
 | `build_data.py` | Tagesdatei und Index schreiben |
 | `scoring.js` | Bewertung, Gewichte, Sterne |
 | `index.html`, `style.css`, `app.js` | die Seite |
-| `assets/` | Teamlogos und Schriften (lokal, nichts wird von fremden Seiten geladen) |
+| `assets/` | Schriften (lokal, nichts wird von fremden Seiten geladen) |
 | `docs/datenquelle.md` | warum ESPN und welche Felder genutzt werden |
 | `tests/` | pytest, Node-Test, Fixtures und erfundene Demo-Daten |
 

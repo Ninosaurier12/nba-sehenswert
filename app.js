@@ -48,7 +48,13 @@ function renderHead(iso) {
 
 // --- Bausteine --------------------------------------------------------------
 
-const logo = (t) => `<img src="assets/logos/${esc(t.abbr.toLowerCase())}.png" alt="" onerror="this.style.visibility='hidden'">`;
+// Teamkürzel auf der Teamfarbe, Schrift schwarz oder weiß, je nachdem was besser lesbar ist.
+function ink(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+    .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.18 ? "#10131a" : "#ffffff";
+}
+const logo = (t) => `<span class="kuerzel" aria-hidden="true" style="background:${esc(t.color)};color:${ink(t.color)}">${esc(t.abbr)}</span>`;
 const colors = (g) => `--gast:${esc(g.away.color)};--heim:${esc(g.home.color)}`;
 
 function starsHtml(s) {

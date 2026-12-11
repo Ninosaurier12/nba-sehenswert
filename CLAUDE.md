@@ -116,8 +116,10 @@ Regeln dazu:
   wird bewertet, alle anderen erscheinen als "noch nicht bewertbar".
 - Score wird im Browser berechnet. Normalisierung und Standardgewichte liegen
   zentral in scoring.js.
-- Teamlogos liegen im Repo (assets/logos), nie zur Laufzeit von fremden Seiten
-  laden. Teamfarben dezent, Lesbarkeit geht vor.
+- Keine Teamlogos (Urheberrecht: Repo und Pages sind öffentlich, entschieden
+  mit Nino am 2026-12-11). Teams erscheinen als Kürzel auf ihrer Teamfarbe.
+  Nichts zur Laufzeit von fremden Seiten laden. Teamfarben dezent, Lesbarkeit
+  geht vor (zu dunkle Farbe -> Zweitfarbe, siehe build_data.py).
 - Streaming-Hinweis (Prime Video / Sky) beeinflusst die Bewertung nie.
 - Bewusst NICHT bauen: Login, Benachrichtigungen, Vorschau auf kommende
   Spiele, Lieblingsteams, Live-Daten, Statistikseiten, League Pass.
