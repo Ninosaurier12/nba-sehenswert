@@ -69,3 +69,10 @@ def test_veroeffentlichte_dateien_ohne_spoiler(path):
     assert find_spoilers(obj) == []
     for g in obj.get("games", []):
         assert set(g.get("metrics", {})) <= METRIC_KEYS
+
+
+def test_dunkle_teamfarbe_wird_durch_zweitfarbe_ersetzt():
+    dark = build_data._accent({"color": "000000", "alternateColor": "ffffff"})
+    assert dark == "#ffffff"
+    assert build_data._accent({"color": "007a33", "alternateColor": "ffffff"}) == "#007a33"
+    assert build_data._accent({"color": "000000"}) == "#000000"  # ohne Zweitfarbe bleibt sie

@@ -16,7 +16,29 @@ from spoiler import find_spoilers
 
 DATA = Path(__file__).parent / "data"
 INDEX_DAYS = 14
+BACKGROUND = "131b2e"  # Seitenhintergrund aus style.css
+MIN_CONTRAST = 1.6
 log = logging.getLogger("build_data")
+
+
+def _luminance(hex_color):
+    channels = [int(hex_color[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    r, g, b = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in channels]
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def _contrast(a, b):
+    la, lb = sorted((_luminance(a), _luminance(b)), reverse=True)
+    return (la + 0.05) / (lb + 0.05)
+
+
+def _accent(team):
+    """Hauptfarbe, außer sie verschwindet auf dem dunklen Hintergrund: dann die Zweitfarbe."""
+    main = team.get("color", "888888")
+    alt = team.get("alternateColor")
+    if _contrast(main, BACKGROUND) < MIN_CONTRAST and alt and _contrast(alt, BACKGROUND) > _contrast(main, BACKGROUND):
+        return "#" + alt
+    return "#" + main
 
 
 def _team(competitor):
@@ -24,7 +46,7 @@ def _team(competitor):
     return {
         "abbr": team["abbreviation"],
         "name": team["displayName"],
-        "color": "#" + team.get("color", "888888"),
+        "color": _accent(team),
     }
 
 
