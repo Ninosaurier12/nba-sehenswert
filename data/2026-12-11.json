@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-11",
+ "games": [
+  {
+   "id": "401909456",
+   "away": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "color": "#c4ced4"
+   },
+   "home": {
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "color": "#008348"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 10,
+    "clutch_max_margin": 14,
+    "clutch_lead_changes": 0,
+    "lead_changes": 5,
+    "ties": 1,
+    "overtime_periods": 0,
+    "comeback": 6,
+    "top_points": 30,
+    "triple_double": false,
+    "total_points": 178
+   }
+  }
+ ]
+}
