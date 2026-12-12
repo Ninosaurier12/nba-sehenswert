@@ -4,6 +4,7 @@ on:
   schedule:
     # GitHub rechnet in UTC. Je zwei Zeiten für Sommer- und Winterzeit,
     # der Job "zeit" lässt nur die passende Hälfte weiterlaufen.
+    # Hinweis: GitHub startet geplante Läufe ohne Garantie, oft verspätet.
     - cron: "0 6 * * *"    # 08:00 Berlin im Sommer
     - cron: "30 7 * * *"   # 09:30 Berlin im Sommer
     - cron: "0 7 * * *"    # 08:00 Berlin im Winter
