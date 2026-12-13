@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-12",
+ "games": [
+  {
+   "id": "401910090",
+   "away": {
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "color": "#eee1c6"
+   },
+   "home": {
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "color": "#5d76a9"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 33,
+    "clutch_max_margin": 35,
+    "clutch_lead_changes": 0,
+    "lead_changes": 3,
+    "ties": 0,
+    "overtime_periods": 0,
+    "comeback": 3,
+    "top_points": 25,
+    "triple_double": false,
+    "total_points": 239
+   }
+  },
+  {
+   "id": "401910091",
+   "away": {
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
+    "color": "#008ca8"
+   },
+   "home": {
+    "abbr": "WSH",
+    "name": "Washington Wizards",
+    "color": "#e31837"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910092",
+   "away": {
+    "abbr": "ORL",
+    "name": "Orlando Magic",
+    "color": "#0150b5"
+   },
+   "home": {
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "color": "#1d428a"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910093",
+   "away": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "color": "#fdb927"
+   },
+   "home": {
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "color": "#860038"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910094",
+   "away": {
+    "abbr": "NY",
+    "name": "New York Knicks",
+    "color": "#1d428a"
+   },
+   "home": {
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "color": "#98002e"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910095",
+   "away": {
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "color": "#266092"
+   },
+   "home": {
+    "abbr": "PHX",
+    "name": "Phoenix Suns",
+    "color": "#e56020"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910096",
+   "away": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "color": "#fec524"
+   },
+   "home": {
+    "abbr": "UTAH",
+    "name": "Utah Jazz",
+    "color": "#79a3dc"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910097",
+   "away": {
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "color": "#c8102e"
+   },
+   "home": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "color": "#e03a3e"
+   },
+   "status": "pending"
+  }
+ ]
+}
