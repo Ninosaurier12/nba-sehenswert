@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-13",
+ "games": [
+  {
+   "id": "401910098",
+   "away": {
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "color": "#008348"
+   },
+   "home": {
+    "abbr": "BKN",
+    "name": "Brooklyn Nets",
+    "color": "#ffffff"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 10,
+    "clutch_max_margin": 11,
+    "clutch_lead_changes": 0,
+    "lead_changes": 2,
+    "ties": 2,
+    "overtime_periods": 0,
+    "comeback": 11,
+    "top_points": 36,
+    "triple_double": false,
+    "total_points": 220
+   }
+  },
+  {
+   "id": "401910099",
+   "away": {
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "color": "#d91244"
+   },
+   "home": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "color": "#007ac1"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 6,
+    "clutch_max_margin": 7,
+    "clutch_lead_changes": 0,
+    "lead_changes": 5,
+    "ties": 7,
+    "overtime_periods": 0,
+    "comeback": 7,
+    "top_points": 32,
+    "triple_double": false,
+    "total_points": 226
+   }
+  },
+  {
+   "id": "401910100",
+   "away": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "color": "#1d428a"
+   },
+   "home": {
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "color": "#ffd520"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910101",
+   "away": {
+    "abbr": "HOU",
+    "name": "Houston Rockets",
+    "color": "#ce0e2d"
+   },
+   "home": {
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "color": "#ce1141"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910102",
+   "away": {
+    "abbr": "LAC",
+    "name": "LA Clippers",
+    "color": "#c8102e"
+   },
+   "home": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "color": "#c4ced4"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910103",
+   "away": {
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "color": "#b4975a"
+   },
+   "home": {
+    "abbr": "SAC",
+    "name": "Sacramento Kings",
+    "color": "#5a2d81"
+   },
+   "status": "pending"
+  }
+ ]
+}
