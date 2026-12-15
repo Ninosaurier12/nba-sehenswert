@@ -103,6 +103,12 @@ Die Standardwerte und die Kurven stehen in `scoring.js`:
 - `DEFAULT_WEIGHTS`: die Startgewichte (Schlussphase 30, Knappheit 20,
   Führungswechsel 15, Comeback 15, Verlängerung 10, Einzelleistung 10,
   Spektakel 0).
+- `BONUS`: Verlängerung, Einzelleistung und Spektakel sind Bonus-Kategorien.
+  Der Score ist der gewichtete Mittelwert der vier Kern-Kategorien, dazu
+  kommen Bonuspunkte, höchstens 100 insgesamt. Bei einer Bonus-Kategorie ist
+  das Gewicht die Zahl der Zusatzpunkte, die sie höchstens bringt (z. B.
+  Verlängerung 10: eine Verlängerung bringt +7, zwei bringen +10). Fehlt sie,
+  zieht das den Score nicht nach unten.
 - `normalize()`: wie jede Rohmetrik auf 0 bis 100 umgerechnet wird. Beispiel:
   `lerp(m.final_margin, 3, 100, 20, 0)` heißt „Abstand 3 oder weniger ergibt
   100, linear fallend bis 0 bei 20“.

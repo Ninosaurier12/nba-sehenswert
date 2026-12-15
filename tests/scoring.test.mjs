@@ -36,3 +36,19 @@ test("Gewichte wirken, alle null ergibt 0", () => {
   const zero = Object.fromEntries(Object.keys(DEFAULT_WEIGHTS).map((k) => [k, 0]));
   assert.equal(score(thriller, zero), 0);
 });
+
+test("Bonus-Kategorien ziehen nie nach unten", () => {
+  // Knappes reguläres Spiel ohne Star-Leistung: Kernwerte zählen allein.
+  const thriller = { ...base, final_margin: 2, clutch_max_margin: 6, clutch_lead_changes: 2,
+    lead_changes: 12, ties: 15, comeback: 12, top_points: 25, total_points: 214 };
+  assert.equal(score(thriller), 90);
+  assert.ok(score({ ...thriller, overtime_periods: 1 }) > score(thriller));
+  assert.equal(score({ ...thriller, overtime_periods: 1 }), 97);
+});
+
+test("Bonus ist auf 100 gedeckelt und wirkt auch beim Blowout", () => {
+  const perfect = { ...base, final_margin: 0, clutch_max_margin: 2, clutch_lead_changes: 3,
+    lead_changes: 20, ties: 10, comeback: 25, overtime_periods: 2, top_points: 55, triple_double: true };
+  assert.equal(score(perfect), 100);
+  assert.equal(score({ ...base, top_points: 50 }), 10);
+});

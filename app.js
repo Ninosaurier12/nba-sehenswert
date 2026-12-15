@@ -1,4 +1,4 @@
-import { CATEGORIES, DEFAULT_WEIGHTS, normalize, score, stars, WORTH_IT } from "./scoring.js";
+import { BONUS, CATEGORIES, DEFAULT_WEIGHTS, normalize, score, stars, WORTH_IT } from "./scoring.js";
 
 const STORAGE_KEY = "nba-sehenswert-gewichte";
 const $ = (sel) => document.querySelector(sel);
@@ -152,7 +152,7 @@ function openDetail(id) {
     const v = Math.round(parts[key]);
     return `<li><span>${label}</span><span class="wert">${v}</span>
       <span class="balken"><span style="width:${v}%"></span></span>
-      <span class="gewicht">Gewicht ${weights[key]}</span></li>`;
+      <span class="gewicht">${BONUS.includes(key) ? `Bonus bis +${weights[key]}` : `Gewicht ${weights[key]}`}</span></li>`;
   }).join("");
   $("#detail").showModal();
 }

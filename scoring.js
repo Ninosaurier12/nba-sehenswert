@@ -11,15 +11,19 @@ export const DEFAULT_WEIGHTS = {
   spektakel: 0,
 };
 
+// Bonus-Kategorien ziehen nie nach unten: Ihr Gewicht ist die Zahl der
+// Zusatzpunkte, die sie höchstens bringen. Alle anderen bilden den Kern.
+export const BONUS = ["verlaengerung", "einzelleistung", "spektakel"];
+
 // Reihenfolge, Namen und spoilerfreie Erklärungen für die Einstellungen.
 export const CATEGORIES = [
   ["schlussphase", "Schlussphase", "Wie eng es in den letzten fünf Minuten zuging."],
   ["knappheit", "Knappheit", "Wie nah die Teams am Ende beieinander lagen."],
   ["fuehrungswechsel", "Führungswechsel", "Wie oft die Führung wechselte oder es Gleichstand gab."],
   ["comeback", "Comeback", "Ob ein Team einen größeren Rückstand aufholen musste."],
-  ["verlaengerung", "Verlängerung", "Ob die reguläre Spielzeit gereicht hat."],
-  ["einzelleistung", "Einzelleistung", "Ob ein Spieler herausragend gepunktet hat."],
-  ["spektakel", "Spektakel", "Wie viele Punkte insgesamt fielen."],
+  ["verlaengerung", "Verlängerung", "Bonus: bis zu so viele Zusatzpunkte, falls die reguläre Spielzeit nicht reichte."],
+  ["einzelleistung", "Einzelleistung", "Bonus: bis zu so viele Zusatzpunkte für eine herausragende Einzelleistung."],
+  ["spektakel", "Spektakel", "Bonus: bis zu so viele Zusatzpunkte, je mehr Punkte insgesamt fielen."],
 ];
 
 const clamp = (x) => Math.max(0, Math.min(100, x));
@@ -43,16 +47,21 @@ export function normalize(m) {
   };
 }
 
-// Gewichteter Mittelwert, gerundet auf eine ganze Zahl.
+// Gewichteter Mittelwert der Kern-Kategorien plus Bonuspunkte, höchstens 100.
 export function score(m, weights = DEFAULT_WEIGHTS) {
   const parts = normalize(m);
   let sum = 0;
   let total = 0;
+  let bonus = 0;
   for (const [key, w] of Object.entries(weights)) {
-    sum += w * parts[key];
-    total += w;
+    if (BONUS.includes(key)) {
+      bonus += (w * parts[key]) / 100;
+    } else {
+      sum += w * parts[key];
+      total += w;
+    }
   }
-  return total ? Math.round(sum / total) : 0;
+  return Math.round(clamp((total ? sum / total : 0) + bonus));
 }
 
 export function stars(s) {
