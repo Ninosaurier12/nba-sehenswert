@@ -145,6 +145,7 @@ function openDetail(id) {
   if (!g || g.status !== "final") return;
   const parts = normalize(g.metrics);
   $("#detail-titel").textContent = `${g.away.name} @ ${g.home.name}`;
+  $("#boxscore").href = `https://www.espn.com/nba/boxscore/_/gameId/${encodeURIComponent(g.id)}`;
   $("#teilwerte").hidden = true;
   $("#zeige-teilwerte").hidden = false;
   $("#teilwerte").innerHTML = CATEGORIES.map(([key, label]) => {

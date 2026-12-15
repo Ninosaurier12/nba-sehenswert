@@ -54,6 +54,7 @@ def overview_text(page):
 
 def test_uebersicht_ohne_spoiler(site):
     name, page = site
+    assert page.query_selector_all("#inhalt a") == []  # kein Ergebnis-Link in der Übersicht
     folded = page.query_selector("details.auslassen summary")
     if folded:
         folded.click()  # auch eingeklappte Spiele prüfen
@@ -79,6 +80,10 @@ def test_detail_erst_nach_tap_mit_hinweis(site):
     assert page.is_visible("#detail")
     assert "Kann leichte Spoiler enthalten" in page.inner_text("#detail")
     assert not page.is_visible("#teilwerte")
+    box = page.query_selector("#boxscore")
+    game_id = page.get_attribute("#inhalt .top", "data-id")
+    assert box.get_attribute("href") == f"https://www.espn.com/nba/boxscore/_/gameId/{game_id}"
+    assert "zeigt das Ergebnis" in box.inner_text()
     page.screenshot(path=SHOTS / f"{name}-detail-hinweis.png")
     page.click("#zeige-teilwerte")
     assert page.is_visible("#teilwerte")
