@@ -91,7 +91,19 @@
     "name": "Boston Celtics",
     "color": "#008348"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 31,
+    "clutch_max_margin": 32,
+    "clutch_lead_changes": 0,
+    "lead_changes": 0,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 0,
+    "top_points": 25,
+    "triple_double": false,
+    "total_points": 237
+   }
   },
   {
    "id": "401910108",
@@ -105,7 +117,19 @@
     "name": "Chicago Bulls",
     "color": "#ce1141"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 5,
+    "clutch_max_margin": 7,
+    "clutch_lead_changes": 0,
+    "lead_changes": 14,
+    "ties": 8,
+    "overtime_periods": 0,
+    "comeback": 8,
+    "top_points": 34,
+    "triple_double": true,
+    "total_points": 245
+   }
   },
   {
    "id": "401910109",
@@ -119,7 +143,19 @@
     "name": "Dallas Mavericks",
     "color": "#0064b1"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 15,
+    "clutch_max_margin": 20,
+    "clutch_lead_changes": 0,
+    "lead_changes": 1,
+    "ties": 0,
+    "overtime_periods": 0,
+    "comeback": 10,
+    "top_points": 35,
+    "triple_double": false,
+    "total_points": 223
+   }
   },
   {
    "id": "401910110",
@@ -133,7 +169,19 @@
     "name": "Memphis Grizzlies",
     "color": "#5d76a9"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 6,
+    "clutch_max_margin": 10,
+    "clutch_lead_changes": 0,
+    "lead_changes": 14,
+    "ties": 5,
+    "overtime_periods": 0,
+    "comeback": 3,
+    "top_points": 44,
+    "triple_double": false,
+    "total_points": 264
+   }
   },
   {
    "id": "401910111",
@@ -147,7 +195,19 @@
     "name": "Houston Rockets",
     "color": "#ce0e2d"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 6,
+    "clutch_max_margin": 9,
+    "clutch_lead_changes": 0,
+    "lead_changes": 6,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 3,
+    "top_points": 30,
+    "triple_double": false,
+    "total_points": 220
+   }
   },
   {
    "id": "401910112",
@@ -161,7 +221,19 @@
     "name": "Phoenix Suns",
     "color": "#e56020"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 18,
+    "clutch_max_margin": 22,
+    "clutch_lead_changes": 0,
+    "lead_changes": 2,
+    "ties": 2,
+    "overtime_periods": 0,
+    "comeback": 6,
+    "top_points": 33,
+    "triple_double": false,
+    "total_points": 230
+   }
   },
   {
    "id": "401910113",
@@ -175,7 +247,19 @@
     "name": "Utah Jazz",
     "color": "#79a3dc"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 4,
+    "clutch_max_margin": 6,
+    "clutch_lead_changes": 0,
+    "lead_changes": 0,
+    "ties": 1,
+    "overtime_periods": 0,
+    "comeback": 0,
+    "top_points": 29,
+    "triple_double": false,
+    "total_points": 234
+   }
   },
   {
    "id": "401910114",
@@ -189,7 +273,19 @@
     "name": "Los Angeles Lakers",
     "color": "#552583"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 8,
+    "clutch_max_margin": 12,
+    "clutch_lead_changes": 0,
+    "lead_changes": 19,
+    "ties": 10,
+    "overtime_periods": 0,
+    "comeback": 5,
+    "top_points": 31,
+    "triple_double": false,
+    "total_points": 214
+   }
   }
  ]
 }
