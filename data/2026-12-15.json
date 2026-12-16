@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-15",
+ "games": [
+  {
+   "id": "401910115",
+   "away": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "color": "#c4ced4"
+   },
+   "home": {
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "color": "#860038"
+   },
+   "status": "pending"
+  },
+  {
+   "id": "401910116",
+   "away": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "color": "#fec524"
+   },
+   "home": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "color": "#e03a3e"
+   },
+   "status": "pending"
+  }
+ ]
+}
