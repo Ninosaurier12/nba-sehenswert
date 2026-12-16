@@ -19,7 +19,7 @@
     "clutch_max_margin": 5,
     "clutch_lead_changes": 1,
     "lead_changes": 20,
-    "ties": 17,
+    "ties": 15,
     "overtime_periods": 0,
     "comeback": 8,
     "top_points": 39,
@@ -39,7 +39,19 @@
     "name": "Portland Trail Blazers",
     "color": "#e03a3e"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 9,
+    "clutch_max_margin": 16,
+    "clutch_lead_changes": 0,
+    "lead_changes": 3,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 9,
+    "top_points": 30,
+    "triple_double": false,
+    "total_points": 231
+   }
   }
  ]
 }
