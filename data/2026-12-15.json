@@ -13,7 +13,19 @@
     "name": "Cleveland Cavaliers",
     "color": "#860038"
    },
-   "status": "pending"
+   "status": "final",
+   "metrics": {
+    "final_margin": 4,
+    "clutch_max_margin": 5,
+    "clutch_lead_changes": 1,
+    "lead_changes": 20,
+    "ties": 17,
+    "overtime_periods": 0,
+    "comeback": 8,
+    "top_points": 39,
+    "triple_double": false,
+    "total_points": 230
+   }
   },
   {
    "id": "401910116",
