@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-16",
+ "games": [
+  {
+   "id": "401910117",
+   "away": {
+    "abbr": "WSH",
+    "name": "Washington Wizards",
+    "color": "#e31837"
+   },
+   "home": {
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "color": "#008348"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 5,
+    "clutch_max_margin": 5,
+    "clutch_lead_changes": 6,
+    "lead_changes": 18,
+    "ties": 7,
+    "overtime_periods": 0,
+    "comeback": 6,
+    "top_points": 36,
+    "triple_double": false,
+    "total_points": 233
+   }
+  },
+  {
+   "id": "401910118",
+   "away": {
+    "abbr": "LAC",
+    "name": "LA Clippers",
+    "color": "#c8102e"
+   },
+   "home": {
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
+    "color": "#008ca8"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 23,
+    "clutch_max_margin": 25,
+    "clutch_lead_changes": 0,
+    "lead_changes": 6,
+    "ties": 1,
+    "overtime_periods": 0,
+    "comeback": 8,
+    "top_points": 23,
+    "triple_double": false,
+    "total_points": 195
+   }
+  },
+  {
+   "id": "401910119",
+   "away": {
+    "abbr": "PHX",
+    "name": "Phoenix Suns",
+    "color": "#e56020"
+   },
+   "home": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "color": "#1d428a"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 12,
+    "clutch_max_margin": 20,
+    "clutch_lead_changes": 0,
+    "lead_changes": 5,
+    "ties": 5,
+    "overtime_periods": 0,
+    "comeback": 7,
+    "top_points": 40,
+    "triple_double": false,
+    "total_points": 228
+   }
+  },
+  {
+   "id": "401910120",
+   "away": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "color": "#fdb927"
+   },
+   "home": {
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "color": "#ffd520"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 23,
+    "clutch_max_margin": 29,
+    "clutch_lead_changes": 0,
+    "lead_changes": 5,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 2,
+    "top_points": 33,
+    "triple_double": false,
+    "total_points": 235
+   }
+  },
+  {
+   "id": "401910121",
+   "away": {
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "color": "#860038"
+   },
+   "home": {
+    "abbr": "ORL",
+    "name": "Orlando Magic",
+    "color": "#0150b5"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 18,
+    "clutch_max_margin": 23,
+    "clutch_lead_changes": 0,
+    "lead_changes": 4,
+    "ties": 2,
+    "overtime_periods": 0,
+    "comeback": 2,
+    "top_points": 26,
+    "triple_double": false,
+    "total_points": 242
+   }
+  },
+  {
+   "id": "401910122",
+   "away": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "color": "#0064b1"
+   },
+   "home": {
+    "abbr": "BKN",
+    "name": "Brooklyn Nets",
+    "color": "#ffffff"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 6,
+    "clutch_max_margin": 12,
+    "clutch_lead_changes": 0,
+    "lead_changes": 2,
+    "ties": 2,
+    "overtime_periods": 0,
+    "comeback": 10,
+    "top_points": 35,
+    "triple_double": false,
+    "total_points": 242
+   }
+  },
+  {
+   "id": "401910123",
+   "away": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "color": "#c4ced4"
+   },
+   "home": {
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "color": "#d91244"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 13,
+    "clutch_max_margin": 17,
+    "clutch_lead_changes": 0,
+    "lead_changes": 10,
+    "ties": 12,
+    "overtime_periods": 0,
+    "comeback": 5,
+    "top_points": 26,
+    "triple_double": false,
+    "total_points": 199
+   }
+  },
+  {
+   "id": "401910124",
+   "away": {
+    "abbr": "UTAH",
+    "name": "Utah Jazz",
+    "color": "#79a3dc"
+   },
+   "home": {
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "color": "#ce1141"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 35,
+    "clutch_max_margin": 38,
+    "clutch_lead_changes": 0,
+    "lead_changes": 5,
+    "ties": 5,
+    "overtime_periods": 0,
+    "comeback": 3,
+    "top_points": 19,
+    "triple_double": false,
+    "total_points": 227
+   }
+  },
+  {
+   "id": "401910125",
+   "away": {
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "color": "#98002e"
+   },
+   "home": {
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "color": "#5d76a9"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 7,
+    "clutch_max_margin": 8,
+    "clutch_lead_changes": 0,
+    "lead_changes": 8,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 10,
+    "top_points": 30,
+    "triple_double": false,
+    "total_points": 219
+   }
+  },
+  {
+   "id": "401910126",
+   "away": {
+    "abbr": "NY",
+    "name": "New York Knicks",
+    "color": "#1d428a"
+   },
+   "home": {
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "color": "#b4975a"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 1,
+    "clutch_max_margin": 6,
+    "clutch_lead_changes": 3,
+    "lead_changes": 18,
+    "ties": 13,
+    "overtime_periods": 0,
+    "comeback": 6,
+    "top_points": 28,
+    "triple_double": false,
+    "total_points": 227
+   }
+  },
+  {
+   "id": "401910127",
+   "away": {
+    "abbr": "SAC",
+    "name": "Sacramento Kings",
+    "color": "#5a2d81"
+   },
+   "home": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "color": "#007ac1"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 11,
+    "clutch_max_margin": 22,
+    "clutch_lead_changes": 0,
+    "lead_changes": 16,
+    "ties": 8,
+    "overtime_periods": 0,
+    "comeback": 5,
+    "top_points": 27,
+    "triple_double": false,
+    "total_points": 215
+   }
+  },
+  {
+   "id": "401910128",
+   "away": {
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "color": "#eee1c6"
+   },
+   "home": {
+    "abbr": "HOU",
+    "name": "Houston Rockets",
+    "color": "#ce0e2d"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 11,
+    "clutch_max_margin": 21,
+    "clutch_lead_changes": 0,
+    "lead_changes": 0,
+    "ties": 0,
+    "overtime_periods": 0,
+    "comeback": 0,
+    "top_points": 21,
+    "triple_double": false,
+    "total_points": 233
+   }
+  },
+  {
+   "id": "401910129",
+   "away": {
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "color": "#552583"
+   },
+   "home": {
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "color": "#266092"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 3,
+    "clutch_max_margin": 6,
+    "clutch_lead_changes": 2,
+    "lead_changes": 10,
+    "ties": 2,
+    "overtime_periods": 0,
+    "comeback": 4,
+    "top_points": 42,
+    "triple_double": false,
+    "total_points": 239
+   }
+  }
+ ]
+}
