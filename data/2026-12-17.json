@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-17",
+ "games": [
+  {
+   "id": "401910130",
+   "away": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "color": "#e03a3e"
+   },
+   "home": {
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "color": "#ffd520"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 8,
+    "clutch_max_margin": 13,
+    "clutch_lead_changes": 0,
+    "lead_changes": 0,
+    "ties": 1,
+    "overtime_periods": 0,
+    "comeback": 0,
+    "top_points": 22,
+    "triple_double": false,
+    "total_points": 208
+   }
+  },
+  {
+   "id": "401910131",
+   "away": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "color": "#0064b1"
+   },
+   "home": {
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "color": "#1d428a"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 3,
+    "clutch_max_margin": 5,
+    "clutch_lead_changes": 1,
+    "lead_changes": 7,
+    "ties": 10,
+    "overtime_periods": 0,
+    "comeback": 6,
+    "top_points": 31,
+    "triple_double": true,
+    "total_points": 219
+   }
+  },
+  {
+   "id": "401910132",
+   "away": {
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "color": "#c8102e"
+   },
+   "home": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "color": "#fec524"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 7,
+    "clutch_max_margin": 10,
+    "clutch_lead_changes": 0,
+    "lead_changes": 3,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 19,
+    "top_points": 33,
+    "triple_double": false,
+    "total_points": 237
+   }
+  }
+ ]
+}
