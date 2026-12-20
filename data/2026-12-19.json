@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-19",
+ "games": [
+  {
+   "id": "401910145",
+   "away": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "color": "#e03a3e"
+   },
+   "home": {
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
+    "color": "#008ca8"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 11,
+    "clutch_max_margin": 11,
+    "clutch_lead_changes": 1,
+    "lead_changes": 8,
+    "ties": 8,
+    "overtime_periods": 1,
+    "comeback": 12,
+    "top_points": 31,
+    "triple_double": false,
+    "total_points": 227
+   }
+  },
+  {
+   "id": "401910146",
+   "away": {
+    "abbr": "ORL",
+    "name": "Orlando Magic",
+    "color": "#0150b5"
+   },
+   "home": {
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "color": "#c8102e"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 8,
+    "clutch_max_margin": 8,
+    "clutch_lead_changes": 0,
+    "lead_changes": 6,
+    "ties": 0,
+    "overtime_periods": 0,
+    "comeback": 8,
+    "top_points": 24,
+    "triple_double": false,
+    "total_points": 190
+   }
+  },
+  {
+   "id": "401910147",
+   "away": {
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "color": "#ce1141"
+   },
+   "home": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "color": "#0064b1"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 21,
+    "clutch_max_margin": 27,
+    "clutch_lead_changes": 0,
+    "lead_changes": 0,
+    "ties": 0,
+    "overtime_periods": 0,
+    "comeback": 0,
+    "top_points": 48,
+    "triple_double": false,
+    "total_points": 235
+   }
+  },
+  {
+   "id": "401910148",
+   "away": {
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "color": "#552583"
+   },
+   "home": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "color": "#fec524"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 8,
+    "clutch_max_margin": 8,
+    "clutch_lead_changes": 3,
+    "lead_changes": 17,
+    "ties": 12,
+    "overtime_periods": 0,
+    "comeback": 10,
+    "top_points": 29,
+    "triple_double": false,
+    "total_points": 220
+   }
+  }
+ ]
+}
