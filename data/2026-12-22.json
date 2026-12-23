@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-22",
+ "games": [
+  {
+   "id": "401910169",
+   "away": {
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "color": "#d91244"
+   },
+   "home": {
+    "abbr": "WSH",
+    "name": "Washington Wizards",
+    "color": "#e31837"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 7,
+    "clutch_max_margin": 9,
+    "clutch_lead_changes": 0,
+    "lead_changes": 4,
+    "ties": 6,
+    "overtime_periods": 0,
+    "comeback": 7,
+    "top_points": 40,
+    "triple_double": false,
+    "total_points": 211
+   }
+  },
+  {
+   "id": "401910170",
+   "away": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "color": "#1d428a"
+   },
+   "home": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "color": "#007ac1"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 10,
+    "clutch_max_margin": 13,
+    "clutch_lead_changes": 0,
+    "lead_changes": 7,
+    "ties": 8,
+    "overtime_periods": 0,
+    "comeback": 6,
+    "top_points": 31,
+    "triple_double": false,
+    "total_points": 244
+   }
+  },
+  {
+   "id": "401910171",
+   "away": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "color": "#0064b1"
+   },
+   "home": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "color": "#fdb927"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 10,
+    "clutch_max_margin": 13,
+    "clutch_lead_changes": 0,
+    "lead_changes": 7,
+    "ties": 3,
+    "overtime_periods": 0,
+    "comeback": 4,
+    "top_points": 29,
+    "triple_double": false,
+    "total_points": 246
+   }
+  }
+ ]
+}
