@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-25",
+ "games": [
+  {
+   "id": "401909097",
+   "away": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "color": "#c4ced4"
+   },
+   "home": {
+    "abbr": "NY",
+    "name": "New York Knicks",
+    "color": "#1d428a"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 2,
+    "clutch_max_margin": 7,
+    "clutch_lead_changes": 0,
+    "lead_changes": 1,
+    "ties": 2,
+    "overtime_periods": 0,
+    "comeback": 7,
+    "top_points": 41,
+    "triple_double": false,
+    "total_points": 184
+   }
+  },
+  {
+   "id": "401909098",
+   "away": {
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "color": "#98002e"
+   },
+   "home": {
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "color": "#008348"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 46,
+    "clutch_max_margin": 50,
+    "clutch_lead_changes": 0,
+    "lead_changes": 2,
+    "ties": 0,
+    "overtime_periods": 0,
+    "comeback": 2,
+    "top_points": 30,
+    "triple_double": false,
+    "total_points": 216
+   }
+  },
+  {
+   "id": "401909099",
+   "away": {
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "color": "#1d428a"
+   },
+   "home": {
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "color": "#552583"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 22,
+    "clutch_max_margin": 26,
+    "clutch_lead_changes": 0,
+    "lead_changes": 3,
+    "ties": 7,
+    "overtime_periods": 0,
+    "comeback": 15,
+    "top_points": 29,
+    "triple_double": false,
+    "total_points": 230
+   }
+  },
+  {
+   "id": "401909100",
+   "away": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "color": "#007ac1"
+   },
+   "home": {
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "color": "#266092"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 7,
+    "clutch_max_margin": 11,
+    "clutch_lead_changes": 0,
+    "lead_changes": 16,
+    "ties": 12,
+    "overtime_periods": 0,
+    "comeback": 12,
+    "top_points": 38,
+    "triple_double": false,
+    "total_points": 221
+   }
+  },
+  {
+   "id": "401909101",
+   "away": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "color": "#fec524"
+   },
+   "home": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "color": "#fdb927"
+   },
+   "status": "final",
+   "metrics": {
+    "final_margin": 8,
+    "clutch_max_margin": 15,
+    "clutch_lead_changes": 0,
+    "lead_changes": 5,
+    "ties": 4,
+    "overtime_periods": 0,
+    "comeback": 8,
+    "top_points": 27,
+    "triple_double": true,
+    "total_points": 224
+   }
+  }
+ ]
+}
